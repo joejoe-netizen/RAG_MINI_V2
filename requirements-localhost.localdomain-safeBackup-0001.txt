@@ -1,0 +1,40 @@
+# Dependencias de RAG_Mini V2
+#
+# Instalacion con uv (desde la carpeta RAG_MINI_V2):
+#   uv venv --python 3.13
+#   uv pip install -r requirements.txt
+#
+# Modelos de Ollama necesarios (no se instalan con pip):
+#   ollama pull qwen3.5:4b-q8_0
+#   ollama pull bge-m3
+
+# ----- Obligatorias -----
+requests>=2.31.0
+numpy>=1.26.0
+pypdf>=4.2.0
+python-docx>=1.1.0
+
+# ----- Opcionales (el programa avisa al arrancar si faltan) -----
+# Busqueda en Internet
+ddgs>=6.0.0
+# Busqueda por palabras exactas (BM25)
+rank-bm25>=0.2.2
+# Extraccion de PDF de mayor calidad (respaldo: pypdf)
+pymupdf>=1.24.0
+# Lectura de paginas web completas en modo internet
+trafilatura>=1.12.0
+# Reranker cross-encoder (RAG_RERANK=1). Instala torch (varios GB); la
+# primera vez descarga BAAI/bge-reranker-v2-m3 (unos 2,3 GB) de Hugging Face.
+sentence-transformers>=3.0.0
+# Lectura en voz alta (RAG_VOZ=1). Solo CPU: instala onnxruntime, no
+# onnxruntime-gpu. Requiere ademas aplay (alsa-utils) y una voz .onnx de
+# Piper con su .onnx.json (RAG_VOZ_MODELO).
+piper-tts==1.4.2
+# Ventana de /prompt con contexto opcional (/prompt sin argumentos). Sin
+# PySide6 o sin entorno grafico, /prompt sigue funcionando en la terminal.
+PySide6>=6.6
+
+# ----- Desarrollo -----
+pytest>=8.0.0
+
+# FAISS ya no es necesario: la busqueda se hace con NumPy.

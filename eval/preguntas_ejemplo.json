@@ -1,0 +1,27 @@
+{
+  "_instrucciones": "Plantilla del conjunto de evaluacion. Sustituya estas entradas por preguntas reales sobre SUS documentos. 'archivo' es la ruta relativa dentro de RAG_DOCUMENTOS (o solo el nombre del archivo, o una carpeta). 'pagina' es opcional y solo tiene sentido en PDF. Las preguntas con 'negativa': true son preguntas cuya respuesta NO esta en sus documentos: sirven para comprobar que el sistema dice 'no encontre nada'. Conviene tener al menos 20 positivas y 5 negativas para que las cifras signifiquen algo.",
+  "preguntas": [
+    {
+      "pregunta": "Que funciones cumple la capa de transporte?",
+      "archivo": "apuntes/redes.pdf",
+      "pagina": 3
+    },
+    {
+      "pregunta": "Cuanto cuesta el plan Pro?",
+      "archivo": "otros/tarifas.docx"
+    },
+    {
+      "pregunta": "REDES1303",
+      "archivo": "apuntes/redes.pdf",
+      "pagina": 3
+    },
+    {
+      "pregunta": "Quien gano el mundial de futbol de 1986?",
+      "negativa": true
+    },
+    {
+      "pregunta": "Como se prepara una lasana de verduras?",
+      "negativa": true
+    }
+  ]
+}

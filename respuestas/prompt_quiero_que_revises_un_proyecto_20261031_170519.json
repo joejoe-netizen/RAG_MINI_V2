@@ -1,0 +1,26 @@
+{
+  "rol": "Profesor universitario especialista en industria minera y diseño de proyectos",
+  "tarea": "Revisar el contenido del archivo 'Trabajo Unidad 1 Boot Camp.docx' para ofrecer recomendaciones, referencias bibliográficas y puntos específicos que deban fortalecerse en la argumentación sobre la implementación de Design Thinking en un proyecto relacionado con la industria minera chilena.",
+  "contexto": "El usuario está desarrollando una unidad académica que propone aplicar metodologías de innovación como el Design Thinking al sector minero. Se requiere evaluar la coherencia teórica y práctica del documento desde una perspectiva académica especializada.",
+  "audiencia": "Estudiante universitario en etapa final de un curso o boot camp, con conocimientos básicos pero necesidad de profundizar en la justificación metodológica.",
+  "idioma": "Español",
+  "extension_aproximada": "Un análisis estructurado dividido en tres secciones: recomendaciones generales, puntos clave para fortalecer la argumentación y lista de referencias sugeridas.",
+  "requisitos": [
+    "Identificar brechas entre la teoría del Design Thinking presentada y su aplicación específica al contexto minero chileno.",
+    "Sugerir mejoras concretas en el razonamiento lógico que conecta los pasos del diseño con los desafíos reales de la minería.",
+    "Proporcionar referencias bibliográficas académicas o profesionales relevantes sobre innovación en minería."
+  ],
+  "restricciones": [
+    "No generar un tutorial paso a paso para implementar Design Thinking, solo evaluar el proyecto existente.",
+    "No añadir secciones de introducción ni conclusión que no estén implícitas en la revisión crítica solicitada.",
+    "Evitar consejos sobre herramientas técnicas o código, centrarse exclusivamente en la argumentación y estructura del documento."
+  ],
+  "formato_salida": "Un informe estructurado con tres apartados claramente diferenciados: Recomendaciones, Puntos a Fortalecer y Referencias Bibliográficas.",
+  "criterios_aceptacion": [
+    "El apartado de recomendaciones debe contener al menos tres acciones concretas derivadas del análisis del documento.",
+    "La sección de puntos a fortalecer debe citar específicamente fallos o debilidades detectables en la argumentación original.",
+    "La lista de referencias debe incluir fuentes verificables relacionadas con minería y diseño centrado en el usuario."
+  ],
+  "peticion_original": "quiero que revises un proyecto relacionado a la industria minera chilena, quiero que revises el archivo: Trabajo Unidad 1 Boot Camp.docx y que me des recomedaciones, referencias, puntos que se pueden fortalecer en la argumentacion del proyecto que propone la implementacion de Design Thinking en el proyecto, asi que debes actuar como un Profesor universitario especialista en industria minera, Profesor de diseno de proyectos, inovacion y tecnologia",
+  "_modo": "completo"
+}

@@ -1,0 +1,29 @@
+{
+  "version": 4,
+  "modelo_embeddings": "bge-m3",
+  "dimension": 1024,
+  "fragmentos": 35,
+  "archivos": {
+    "S5_ACTIVIDAD_FORMATIVA_CIERRE_GSTPT1301_DES.pdf": {
+      "sha256": "db4225de3c18ab3f557daaef7b2d69bfc6b51a14d4ae1107a378dbef4fef41f6",
+      "fragmentos": 5
+    },
+    "S5_CIERRE_GSTPT1301-2024.pdf": {
+      "sha256": "7f6d82eb4a288351026501ebcef01d0bf21fffdbe956a7edbcce15657dec6ca0",
+      "fragmentos": 1
+    },
+    "S5_INTERACTIVO_PROFUNDIZACION_GSTPT1301_DES.pdf": {
+      "sha256": "8df0ea512f1ccc8be7427df40cc70e320b88452a5057c4bed9a2b99d68ff6441",
+      "fragmentos": 12
+    },
+    "S5_NOTAS_PROFUNDIZACION_GSTPT1301_DES.pdf": {
+      "sha256": "f94c9bb2a1f673e17ad8acb512256594b0d3028f2d697cc104df51cefcce73e4",
+      "fragmentos": 12
+    },
+    "S5_PODCAST_INICIO_GSTPT1301_DES.pdf": {
+      "sha256": "7f157903e4d6280192c5fae0833eac2411ea0df1c317767676da070bb7272ce9",
+      "fragmentos": 5
+    }
+  },
+  "creado": "2026-11-18T13:32:25"
+}

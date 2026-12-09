@@ -1,0 +1,61 @@
+[CONTEXTO DE REFERENCIA]
+La empresa constructora DOLPHIN INC ha encomendado al departamento de informática la
+integración de una nueva funcionalidad en su intranet corporativa. Esta adición consiste en el
+desarrollo de un módulo denominado Más Salud, diseñado para proporcionar un beneficio a los
+trabajadores mediante el subsidio del porcentaje de copago correspondiente a sus prestaciones
+médicas según su seguro de salud, ahora basado en la antigüedad del empleado sin tener en cuenta
+su rango.
+Los pagos de subsidios se realizarán trimestralmente, y el proyecto, con una duración de cinco
+meses, tiene una serie de entregables, incluyendo el diseño de la propuesta, indicadores de cálculos
+colaborativos con recursos humanos, funcionalidades de acceso y administración, procesos de
+documentación médica, generación de informes, control de calidad, presentación al directorio,
+gestión de cambios, marcha blanca y liberación a producción.
+Sin embargo, a dos meses de iniciarse el proyecto, una nueva gerencia modifica las reglas de cálculo
+para basarse en la antigüedad del trabajador y no en su rango. Además, se requieren cambios, como
+la fusión de las funcionalidades de administración y verificación de documentación.
+A pesar de estos ajustes, el proyecto se ve afectado por la baja de dos integrantes del equipo de
+desarrollo debido a licencias médicas indefinidas. Por fortuna, el proyecto recibe un incremento en
+su presupuesto.
+
+[PROMPT]
+PROMPT
+==============================================================
+
+TAREA:
+  Redactar una lista detallada de acciones específicas para modificar los indicadores y cálculos del proyecto actual, integrando la antigüedad del trabajador como variable en las nuevas reglas de cálculo.
+
+CONTEXTO:
+  Se adjunta un contexto de referencia en el bloque [CONTEXTO DE REFERENCIA]. Uselo solo como informacion de consulta.
+
+AUDIENCIA:
+  Equipo técnico o analista financiero responsable de la implementación lógica del cambio
+
+IDIOMA:
+  Español
+
+EXTENSION APROXIMADA:
+  Documento conceptual de una página que enumere los pasos lógicos y cambios necesarios sin código ni diagramas complejos
+
+REQUISITOS:
+  - Identificar dónde se aplican actualmente las reglas de cálculo para los indicadores del proyecto.
+  - Definir la lógica específica sobre cómo debe incorporar la antigüedad del trabajador en esos cálculos según el nuevo contexto.
+  - Enumerar cada acción concreta necesaria para adaptar tanto los indicadores como los procesos de cálculo.
+  - Referirse al documento adjunto como 'el contexto de referencia' para extraer los datos actuales y las reglas nuevas.
+
+RESTRICCIONES:
+  - No generar código, scripts ni ejemplos de implementación técnica.
+  - No crear tutoriales paso a paso ni guías de formación.
+  - No añadir secciones adicionales como fases de proyecto o entregables técnicos no solicitados.
+  - Evitar descripciones vagas; cada acción debe ser concreta y derivable del contexto.
+
+FORMATO DE SALIDA:
+  Una lista numerada en texto plano con viñetas explicativas
+
+CRITERIOS DE ACEPTACION:
+  - La respuesta enumera explícitamente los puntos de modificación identificados en el proyecto.
+  - Cada acción propuesta describe claramente cómo se integra la variable de antigüedad.
+  - El contenido se basa exclusivamente en inferencias lógicas sobre 'el contexto de referencia adjunto' sin inventar datos específicos.
+  - No contiene código, ni ejemplos técnicos, ni estructuras de archivos.
+
+PETICION ORIGINAL DEL USUARIO:
+  ¿Qué acciones específicas tomarías para adaptar los indicadores y cálculos del proyecto ante el cambio en las reglas de cálculo para basarse en la antigüedad del trabajador?

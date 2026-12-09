@@ -1,0 +1,26 @@
+{
+  "tarea": "Analizar un CV de Ciencias Políticas y generar una lista de opciones laborales en Belgrado y Pancevo (Serbia) para perfiles sin experiencia laboral, priorizando trabajos o ONGs remunerados.",
+  "contexto": "El usuario es graduado en Ciencias Políticas con historial laboral nulo. Busca oportunidades iniciales en Serbia específicas en dos ciudades: Belgrado y Pancevo. El objetivo es encontrar empleo que no requiera experiencia previa pero sea pagado, incluyendo el sector de ONGs.",
+  "audiencia": "Un candidato recién graduado sin experiencia profesional buscando orientación concreta sobre su mercado laboral local.",
+  "idioma": "Español",
+  "extension_aproximada": "Una lista detallada con descripciones breves para cada opción identificada.",
+  "requisitos": [
+    "Identificar empresas o ONGs en Belgrado y Pancevo que contraten sin experiencia previa.",
+    "Enfocarse exclusivamente en posiciones remuneradas.",
+    "Aprovechar las habilidades adquiridas en Ciencias Políticas (análisis, redacción, gestión de proyectos) para justificar la idoneidad del candidato."
+  ],
+  "restricciones": [
+    "No incluir trabajos voluntarios no remunerados a menos que sean parte de un programa estructurado con pago.",
+    "No generar tutoriales sobre cómo conseguir empleo ni guías paso a paso, solo las opciones concretas.",
+    "Limitar el alcance a Belgrado y Pancevo; no buscar en otras ciudades serbias."
+  ],
+  "formato_salida": "Una lista estructurada de propuestas laborales con nombre del empleador/ONG, ubicación (Belgrado o Pancevo), tipo de puesto y breve descripción de la función.",
+  "criterios_aceptacion": [
+    "Cada opción listada debe estar ubicada en Belgrado o Pancevo.",
+    "Todas las opciones deben ser explícitamente remuneradas.",
+    "El número de puestos sugeridos debe ser al menos tres para cubrir ambas ciudades si es posible, o dos si solo hay una opción viable por ciudad.",
+    "La descripción del puesto debe relacionarse con competencias típicas de Ciencias Políticas."
+  ],
+  "peticion_original": "quiero que revises el CV y me digas las mejores opciones de trabajo en Serbia (Balgrado y Pancevo) ademas que me busques trabajos en que pueda realizar sin experiencia en base a los estudios del CV (Ciencias Politicas) sin experiencia laboral, adeque trabajo o ONG puedo participar que sea remunerado",
+  "_modo": "completo"
+}

@@ -1,0 +1,25 @@
+{
+  "version": 4,
+  "modelo_embeddings": "bge-m3",
+  "dimension": 1024,
+  "fragmentos": 44,
+  "archivos": {
+    "S4_CIERRE_GSTPT1301-2024.pdf": {
+      "sha256": "ce212ca8338c366fd3ce53c505db9ac3eb06aff7730f4a5a65d1d1f85a1927ac",
+      "fragmentos": 3
+    },
+    "S4_INTERACTIVO_PROFUNDIZACION_GSTPT1301_DES.pdf": {
+      "sha256": "a1c595a3af9314229bfdd1a6d5e9d57210ab0a9ba434287222f0bcf3a01a3c94",
+      "fragmentos": 15
+    },
+    "S4_NOTAS_PROFUNDIZACION_GSTPT1301_DES.pdf": {
+      "sha256": "867dcdf93da5dd67a44a78998d0fbdf6a50afc153a6281d05bd6d2773ca96110",
+      "fragmentos": 22
+    },
+    "S4_PODCAST_INICIO_GSTPT1301_DES.pdf": {
+      "sha256": "48582c08c78e8f676fc72944ed86cb461898d1a7af69f8000c9620d9fa3706df",
+      "fragmentos": 4
+    }
+  },
+  "creado": "2026-11-11T03:54:35"
+}
